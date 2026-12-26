@@ -1,3 +1,5 @@
+--Иногда слабоуспевающий ученик может обойти своих одноклассников (и не только) — перефразируй, кратко, без воды, можно со скобками )))
+
 if getgenv().Syrniki and getgenv().Syrniki.Unload then
     pcall(getgenv().Syrniki.Unload, getgenv().Syrniki)
 end
